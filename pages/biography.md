@@ -6,7 +6,7 @@ permalink: /biography.html
 credits: true
 ---
 
-{% include feature/jumbotron.html objectid="objects/nora-aunor-header.jpg" %}
+{% include feature/jumbotron.html objectid="objects/noraaunor.jpg" %}
 
 {% include feature/nav-menu.html sections="Childhood;Start of Career" %}
 
