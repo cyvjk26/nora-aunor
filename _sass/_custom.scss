@@ -1,4 +1,17 @@
-/* 
+/* Cards para sa biography sections */
+.bio-card {
+  background: #faf5ea;              /* cream */
+  border-left: 4px solid #b08d44;   /* gold */
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,.1);
+  padding: 1.25rem 1.5rem;
+  margin-bottom: 1.5rem;
+}
+.bio-card h2 {
+  font-size: 1.4rem;
+  color: #4a3220;                   /* dark brown */
+  margin-top: 0;
+}/* 
     Put your custom SCSS here! 
     This allows you to override any CollectionBuilder or Bootstrap CSS without modifying the base theme files directly.
 */
