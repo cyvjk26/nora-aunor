@@ -6,7 +6,7 @@ permalink: /biography.html
 credits: true
 ---
 
-{% include feature/jumbotron.html objectid="objects/noraaunor.jpg" %}
+<img src="{{ '/objects/noraaunor.jpg' | relative_url }}" alt="Nora Aunor" class="img-fluid rounded mb-4">
 
 {% include feature/nav-menu.html sections="Childhood;Start of Career" %}
 
