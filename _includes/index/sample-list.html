@@ -1,0 +1,65 @@
+{%- assign image-items = site.data[site.metadata] | where_exp: 'item', 'item.objectid' | where_exp: "item","item.format contains 'image'" -%}
+{%- assign youtube-items = site.data[site.metadata] | where_exp: 'item', 'item.objectid' | where_exp: "item","item.youtubeid" -%}
+{%- if youtube-items -%}{%- assign list-items = image-items | concat: youtube-items -%}{%- else -%}{%- assign list-items = image-items -%}{%- endif -%}
+{%- assign list-items = list-items | where_exp: 'item','item.parentid == nil' -%}
+{%- assign list-max = include.max | default: 6 -%}
+
+<style>
+    .sample-list .list-group-item {
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+        border: 0;
+        border-left: 4px solid #a67c34;
+        border-radius: .4rem;
+        margin-bottom: .6rem;
+        background: #fbf6ec;
+        box-shadow: 0 1px 3px rgba(92, 58, 30, .15);
+        text-decoration: none;
+        color: inherit;
+        transition: transform .15s ease, box-shadow .15s ease, background .15s ease;
+    }
+    .sample-list .list-group-item:hover {
+        transform: translateX(4px);
+        background: #f5ead2;
+        box-shadow: 0 3px 8px rgba(92, 58, 30, .25);
+    }
+    .sample-list .sample-thumb {
+        width: 96px;
+        height: 64px;
+        object-fit: cover;
+        border-radius: .3rem;
+        flex-shrink: 0;
+        background: #333;
+    }
+    .sample-list .sample-title { font-weight: 700; line-height: 1.25; color: #5c3a1e; }
+    .sample-list .sample-meta { font-size: .8rem; color: #8b6b4a; }
+    .sample-list .sample-arrow { margin-left: auto; color: #a67c34; font-size: 1.3rem; }
+</style>
+
+<div class="card mb-3 sample-list">
+    <div class="card-body">
+        {% if include.title %}<h2 class="card-title h5">{{ include.title }}</h2>{% endif %}
+        <div class="list-group list-group-flush">
+            {%- for c in list-items limit: list-max -%}
+            {%- if c.youtubeid -%}
+                {%- assign thumb = "https://img.youtube.com/vi/" | append: c.youtubeid | append: "/hqdefault.jpg" -%}
+            {%- elsif c.filename contains '/' -%}
+                {%- assign thumb = c.filename -%}
+            {%- else -%}
+                {%- assign thumb = '/objects/' | relative_url | append: c.filename -%}
+            {%- endif -%}
+            <a class="list-group-item" href="{{ '/item.html' | relative_url }}?id={{ c.objectid }}">
+                <img class="sample-thumb" src="{{ thumb }}" alt="" loading="lazy">
+                <div>
+                    <div class="sample-title">{{ c.title }}</div>
+                    {%- if c.date or c.creator -%}
+                    <div class="sample-meta">{{ c.date }}{% if c.date and c.creator %} &middot; {% endif %}{{ c.creator }}</div>
+                    {%- endif -%}
+                </div>
+                <span class="sample-arrow" aria-hidden="true">&rsaquo;</span>
+            </a>
+            {%- endfor -%}
+        </div>
+    </div>
+</div>
