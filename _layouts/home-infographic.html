@@ -2,7 +2,51 @@
 # Default home page with boxes providing collection stats
 layout: page
 ---
-<div class="row">
+<style>
+    .home-themed .card {
+        border: 0;
+        border-left: 4px solid #a67c34;
+        border-radius: .4rem;
+        background: #fbf6ec;
+        box-shadow: 0 1px 3px rgba(92, 58, 30, .15);
+        transition: box-shadow .15s ease;
+    }
+    .home-themed .card:hover {
+        box-shadow: 0 3px 8px rgba(92, 58, 30, .25);
+    }
+    .home-themed .card-title,
+    .home-themed .card-header {
+        color: #5c3a1e;
+        font-weight: 700;
+    }
+    .home-themed .card-text,
+    .home-themed .card-body p {
+        color: #3b2a1a;
+    }
+    .home-themed .card a.text-dark {
+        color: #5c3a1e !important;
+    }
+    .home-themed .btn-primary {
+        background-color: #a67c34;
+        border-color: #a67c34;
+        color: #fff;
+    }
+    .home-themed .btn-primary:hover {
+        background-color: #8b6428;
+        border-color: #8b6428;
+    }
+    .home-themed .btn-outline-secondary {
+        color: #8b6428;
+        border-color: #a67c34;
+        background: transparent;
+    }
+    .home-themed .btn-outline-secondary:hover {
+        background-color: #a67c34;
+        border-color: #a67c34;
+        color: #fff;
+    }
+</style>
+<div class="row home-themed">
 
   <div class="col-md-8">
 
