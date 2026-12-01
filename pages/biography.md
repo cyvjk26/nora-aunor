@@ -36,7 +36,7 @@ Buod: Nagsimula ang karera ni Nora Aunor sa pag-awit sa mga amateur contest, sum
 
 ## Awards and Achievements
 
-Si Nora Aunor ay tumanggap ng maraming parangal sa larangan ng pelikula, telebisyon, at musika. Kinilala siya ng marami bilang "Most Awarded Filipino Actress". Kabilang sa kaniyang mga pangunahing parangal at pagkilalaang:
+Si Nora Aunor ay tumanggap ng maraming parangal sa larangan ng pelikula, telebisyon, at musika. Kinilala siya ng marami bilang "Most Awarded Filipino Actress". Kabilang sa kaniyang mga pangunahing parangal at pagkilala ang:
 
 <ul>
   <li>National Artist of the Philippines for Film and Broadcast Arts (2025)</li>
