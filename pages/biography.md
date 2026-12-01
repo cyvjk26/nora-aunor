@@ -3,7 +3,7 @@ title: Biography of Nora Aunor
 layout: about
 permalink: /biography.html
 # include CollectionBuilder info at bottom
-credits: true
+credits: false
 ---
 
 <img src="{{ '/objects/noraaunor.jpg' | relative_url }}" alt="Nora Aunor" class="img-fluid rounded mb-4">
