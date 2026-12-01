@@ -10,11 +10,7 @@ credits: false
 
 {% include feature/jumbotron.html objectid="objects/nora-aunor-header.jpg" %}
 
-{% include feature/nav-menu.html sections="About the Page;About the Superstar;Credits" %}
-
-## About the Page
-
-This project aims to collect and present the works of Nora Aunor. We find her works relevant because, as a National Artist for Film and Broadcast Arts, her body of work remains an iconic part of Philippine cinema. This collection aims to preserve the legacy of the late Nora Aunor by showcasing her remarkable artistry and significant contributions to the Philippine film industry.
+{% include feature/nav-menu.html sections="About the Superstar;Rationale;Credits" %}
 
 ## About the Superstar
 
@@ -23,6 +19,10 @@ Nora Aunor (1953–2025) was a National Artist and the most awarded Filipino act
 Aunor appeared in more than 170 motion pictures, many of which were celebrated for their patriotic, feminist, and socio-political themes. Her performances often resonated deeply with Filipino audiences, reflecting the social realities and aspirations of the time. As a producer, she helped shape the narratives of her films, ensuring that strong female leads and socially conscious stories reached the silver screen. Her contributions extended beyond acting, as she also captivated audiences with her singing talent, further solidifying her status as a multifaceted entertainer. The breadth of her work, combined with her enduring popularity, made her a cultural icon whose influence persisted long after her peak years in the film industry.
 
 The passing of Nora Aunor in 2025 marked the end of an era in Philippine entertainment. Her death was met with widespread mourning from fans, colleagues, and critics alike, who celebrated her life and legacy as a trailblazer for Filipino women in the arts. Aunor’s career remains a testament to her talent, resilience, and dedication to her craft, leaving an indelible mark on the cultural heritage of the Philippines. Her story continues to inspire new generations of artists, serving as a reminder of the power of performance to reflect and shape societal values.
+
+## About the Page
+
+This projects aims to collect and preserve the works of Nora Aunor. Preserving the legacy of the late Nora Aunor is essential in recognizing not only her remarkable artistry but also her significant contributions to the Philippine film industry. She devoted her life to acting and inspired generations of Filipinos to continue celebrating and advancing local filmmaking.
 
 ## Credits
 
