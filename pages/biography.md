@@ -38,6 +38,6 @@ Buod: Nagsimula ang karera ni Nora Aunor sa pag-awit sa mga amateur contest, sum
 
 ## Awards and Achievements
 
-Si Nora Aunor ay unang nakilala sa 
+Si Nora Aunor ay unang nakilala bilang mang-aawit. Siya ay nagwagi sa Tawag ng Tanghalan noong 1967. Sinundan ito ng kaniyang unang paglabas sa telebisyon sa programang An Evening with Pilita
 
 </div>
