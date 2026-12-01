@@ -10,7 +10,7 @@ credits: false
 
 {% include feature/jumbotron.html objectid="objects/nora-aunor-header.jpg" %}
 
-{% include feature/nav-menu.html sections="About the Superstar;Rationale;Credits" %}
+{% include feature/nav-menu.html sections="About the Superstar;Rationale;Credits;References" %}
 
 <div class="bio-card" markdown="1">
 
