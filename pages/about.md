@@ -12,6 +12,8 @@ credits: false
 
 {% include feature/nav-menu.html sections="About the Superstar;Rationale;Credits" %}
 
+<div class="bio-card" markdown="1">
+
 ## About the Superstar
 
 Nora Aunor (1953–2025) was a National Artist and the most awarded Filipino actress, known for her dramatic roles and music career. Nora Cabaltera Villamayor, universally recognized by her stage name Nora Aunor, was a preeminent Filipino actress, producer, and singer whose career spanned over five decades. Born in 1953 in Iriga, Camarines Sur, in the Luzon region, she rose from humble beginnings to become one of the most influential cultural figures in Philippine history. Aunor was widely regarded as the most awarded Filipino actress in history, earning the moniker "Superstar" of the Philippines for her unparalleled box-office dominance and critical acclaim. Her professional legacy was formally cemented when she was conferred the title of National Artist of the Philippines for Film and Broadcast Arts in 2022, a distinction that highlighted her profound impact on the nation's cinematic and musical landscapes.
@@ -20,9 +22,17 @@ Aunor appeared in more than 170 motion pictures, many of which were celebrated f
 
 The passing of Nora Aunor in 2025 marked the end of an era in Philippine entertainment. Her death was met with widespread mourning from fans, colleagues, and critics alike, who celebrated her life and legacy as a trailblazer for Filipino women in the arts. Aunor’s career remains a testament to her talent, resilience, and dedication to her craft, leaving an indelible mark on the cultural heritage of the Philippines. Her story continues to inspire new generations of artists, serving as a reminder of the power of performance to reflect and shape societal values.
 
+</div>
+
+<div class="bio-card" markdown="1">
+
 ## Rationale
 
 This projects aims to collect and preserve the works of Nora Aunor. Preserving the legacy of the late Nora Aunor is essential in recognizing not only her remarkable artistry but also her significant contributions to the Philippine film industry. She devoted her life to acting and inspired generations of Filipinos to continue celebrating and advancing local filmmaking.
+
+</div>
+
+<div class="bio-card" markdown="1">
 
 ## Credits
 
@@ -32,6 +42,10 @@ The films are embedded from YouTube and remain the property of their respective 
 
 The site is built with CollectionBuilder, an open source framework for digital collections, and is hosted on GitHub Pages.
 
+</div>
+
+<div class="bio-card" markdown="1">
+
 ## References
 "Nora Aunor" on English Wikipedia,
 Nora Aunor - National Commission for Culture and the Arts,
@@ -39,3 +53,5 @@ Nora Aunor - National Historical Commission of the Philippines,
 Nora Aunor - National Museum of the Philippines,
 Nora Aunor - Department of Tourism,
 Nora Aunor - Atlas Pilipinas
+
+</div>
