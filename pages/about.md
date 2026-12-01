@@ -20,7 +20,7 @@ Aunor appeared in more than 170 motion pictures, many of which were celebrated f
 
 The passing of Nora Aunor in 2025 marked the end of an era in Philippine entertainment. Her death was met with widespread mourning from fans, colleagues, and critics alike, who celebrated her life and legacy as a trailblazer for Filipino women in the arts. Aunor’s career remains a testament to her talent, resilience, and dedication to her craft, leaving an indelible mark on the cultural heritage of the Philippines. Her story continues to inspire new generations of artists, serving as a reminder of the power of performance to reflect and shape societal values.
 
-## About the Page
+## Rationale
 
 This projects aims to collect and preserve the works of Nora Aunor. Preserving the legacy of the late Nora Aunor is essential in recognizing not only her remarkable artistry but also her significant contributions to the Philippine film industry. She devoted her life to acting and inspired generations of Filipinos to continue celebrating and advancing local filmmaking.
 
