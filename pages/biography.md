@@ -8,7 +8,7 @@ credits: true
 
 <img src="{{ '/objects/noraaunor.jpg' | relative_url }}" alt="Nora Aunor" class="img-fluid rounded mb-4">
 
-{% include feature/nav-menu.html sections="Childhood;Start of Career" %}
+{% include feature/nav-menu.html sections="Childhood;Start of Career;Awards and Achievements" %}
 
 <div class="bio-card" markdown="1">
 
@@ -31,5 +31,7 @@ Ang kanyang malaking break ay dumating noong 1967 nang manalo siya sa pambansang
 Pagkatapos ng kanyang panalo, nagsimula siyang mag-guest sa telebisyon at nabigyan ng pagkakataon ng Sampaguita Pictures. Sa parehong taon, ginawa niya ang kanyang unang pelikula na All Over the World (1967), na naging simula ng kanyang matagumpay na karera bilang aktres.
 
 Buod: Nagsimula ang karera ni Nora Aunor sa pag-awit sa mga amateur contest, sumikat matapos manalo sa Tawag ng Tanghalan noong 1967, at pagkatapos ay pumasok sa mundo ng pelikula sa pamamagitan ng All Over the World noong 1967.
+
+## Awards and Achievements
 
 </div>
