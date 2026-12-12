@@ -42,6 +42,8 @@ The films are embedded from YouTube and remain the property of their respective 
 
 The site is built with CollectionBuilder, an open source framework for digital collections, and is hosted on GitHub Pages.
 
+This site utilized the use of AI (Claude) in the coding process.
+
 </div>
 
 <div class="bio-card" markdown="1">
