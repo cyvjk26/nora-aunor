@@ -14,7 +14,7 @@ credits: false
 
 ## Childhood
 
-Si Nora Aunor (ipinanganak bilang Nora Cabaltera Villamayor noong Mayo 21, 1953 sa Iriga, Camarines Sur) ay lumaki sa isang mahirap na pamilya. Bata pa lamang siya ay nakaranas na siya ng kahirapan at tumulong sa paghahanapbuhay ng kanilang pamilya. Nagbebenta siya ng tubig at mani sa istasyon ng tren at sa mga bus upang makatulong sa kanilang gastusin. Minsan ay pumapasok pa siya sa paaralan nang nakayapak dahil sa kakulangan sa pera.
+Nora Aunor (born Nora Cabaltera Villamayor on May 21, 1953, in Iriga, Camarines Sur) grew up in a poor family. From a young age, she experienced hardship and helped her family earn a living. She sold water and peanuts at the train station and on buses to help cover their expenses. At times, she would even go to school barefoot due to a lack of money.
 
 </div>
 
@@ -22,11 +22,11 @@ Si Nora Aunor (ipinanganak bilang Nora Cabaltera Villamayor noong Mayo 21, 1953 
 
 ## Start of Career
 
-Nagsimula ang karera ni Nora Aunor bilang isang mang-aawit sa mga amateur singing contest sa Bicol. Noong 1965, nanalo siya sa mga lokal na patimpalak sa pag-awit sa Naga City, na nagbigay sa kanya ng kumpiyansa upang sumali sa mas malalaking kompetisyon.
+Nora Aunor began her career as a singer, participating in amateur singing contests in the Bicol region. In 1965, she won local singing competitions in Naga City, which gave her the confidence to enter larger-scale contests.
 
-Ang kanyang malaking break ay dumating noong 1967 nang manalo siya sa pambansang patimpalak na Tawag ng Tanghalan sa edad na 14. Dahil sa tagumpay na ito, nakilala siya sa buong bansa at nabuksan ang maraming oportunidad sa industriya ng aliwan.
+Her big break came in 1967 when, at the age of 14, she won the national singing competition *Tawag ng Tanghalan*. This victory brought her nationwide recognition and opened up numerous opportunities within the entertainment industry.
 
-Pagkatapos ng kanyang panalo, nagsimula siyang mag-guest sa telebisyon at nabigyan ng pagkakataon ng Sampaguita Pictures. Sa parehong taon, ginawa niya ang kanyang unang pelikula na All Over the World (1967), na naging simula ng kanyang matagumpay na karera bilang aktres.
+Following her win, she began making guest appearances on television and was offered an opportunity by Sampaguita Pictures. That same year, she starred in her first film, *All Over the World* (1967), marking the beginning of her successful career as an actress.
 
 </div>
 
@@ -34,7 +34,7 @@ Pagkatapos ng kanyang panalo, nagsimula siyang mag-guest sa telebisyon at nabigy
 
 ## Awards and Achievements
 
-Si Nora Aunor ay tumanggap ng maraming parangal sa larangan ng pelikula, telebisyon, at musika. Kinilala siya ng marami bilang "Most Awarded Filipino Actress". Kabilang sa kaniyang mga pangunahing parangal at pagkilala ang:
+Nora Aunor has received numerous awards in the fields of film, television, and music. She is widely recognized as the "Most Awarded Filipino Actress." Among her major awards and recognitions are:
 
 <ul style="padding-left: 2em;">
   <li>National Artist of the Philippines for Film and Broadcast Arts (2025)</li>
