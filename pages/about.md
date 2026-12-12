@@ -36,7 +36,7 @@ This projects aims to collect and preserve the works of Nora Aunor. Preserving t
 
 ## Credits
 
-This database was developed by Kylie Agluba, John Ariem, Viane Gabo, Carynna Nery, and Cristine Potorio in partial fulfillment of the requirements for the subject ART003: Arts Appreciation (1st Semester, AY 2026–2027) under the guidance of Prof. Adrian Mendizabal.
+This database was created by Kylie Agluba, John Ariem, Viane Gabo, Carynna Nery, and Cristine Potorio in partial fulfillment of the requirements for ART003: Arts Appreciation (1st Semester, AY 2026–2027) under the guidance of Prof. Adrian Mendizabal.”
 
 The films are embedded from YouTube and remain the property of their respective owners. This site does not host any video.
 
